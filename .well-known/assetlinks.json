@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.triassictiles.app",
+        "sha256_cert_fingerprints": ["3B:3D:70:34:EB:BC:EA:49:E4:BA:1D:2B:7C:3E:62:7E:90:46:CD:5A:98:BC:8A:58:2C:AF:EB:06:B3:04:26:6B"]
+      }
+    }]
