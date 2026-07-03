@@ -3,6 +3,9 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.triassictiles.app",
-        "sha256_cert_fingerprints": ["3B:3D:70:34:EB:BC:EA:49:E4:BA:1D:2B:7C:3E:62:7E:90:46:CD:5A:98:BC:8A:58:2C:AF:EB:06:B3:04:26:6B"]
+        "sha256_cert_fingerprints": [
+          "3B:3D:70:34:EB:BC:EA:49:E4:BA:1D:2B:7C:3E:62:7E:90:46:CD:5A:98:BC:8A:58:2C:AF:EB:06:B3:04:26:6B",
+          "A6:38:46:C2:3C:5B:A0:48:40:84:33:BC:A9:F7:A0:A4:F5:94:E7:AA:80:DD:09:FB:A0:4E:18:1C:A7:D4:11:12"
+        ]
       }
     }]
